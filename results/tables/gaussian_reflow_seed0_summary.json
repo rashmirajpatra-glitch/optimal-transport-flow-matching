@@ -1,0 +1,12 @@
+{
+  "target": "gaussian",
+  "method": "reflow",
+  "seed": 0,
+  "profile": "quick",
+  "steps": 1500,
+  "batch_size": 256,
+  "train_time_s": 2.758,
+  "ot_time_s": 0.0,
+  "final_loss": 5.2e-05,
+  "device": "cpu"
+}

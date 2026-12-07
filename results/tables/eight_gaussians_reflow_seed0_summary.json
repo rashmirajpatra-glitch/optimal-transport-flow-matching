@@ -1,0 +1,12 @@
+{
+  "target": "eight_gaussians",
+  "method": "reflow",
+  "seed": 0,
+  "profile": "quick",
+  "steps": 1500,
+  "batch_size": 256,
+  "train_time_s": 2.821,
+  "ot_time_s": 0.0,
+  "final_loss": 0.003277,
+  "device": "cpu"
+}

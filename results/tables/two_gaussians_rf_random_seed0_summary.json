@@ -1,0 +1,12 @@
+{
+  "target": "two_gaussians",
+  "method": "rf_random",
+  "seed": 0,
+  "profile": "quick",
+  "steps": 1500,
+  "batch_size": 256,
+  "train_time_s": 2.56,
+  "ot_time_s": 0.042,
+  "final_loss": 1.671165,
+  "device": "cpu"
+}

@@ -1,0 +1,12 @@
+{
+  "target": "checkerboard",
+  "method": "reflow",
+  "seed": 0,
+  "profile": "quick",
+  "steps": 1500,
+  "batch_size": 256,
+  "train_time_s": 2.747,
+  "ot_time_s": 0.0,
+  "final_loss": 0.000109,
+  "device": "cpu"
+}

@@ -1,0 +1,12 @@
+{
+  "target": "gaussian",
+  "method": "rf_sinkhorn",
+  "seed": 0,
+  "profile": "quick",
+  "steps": 1500,
+  "batch_size": 256,
+  "train_time_s": 36.699,
+  "ot_time_s": 33.554,
+  "final_loss": 0.035564,
+  "device": "cpu"
+}
